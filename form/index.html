@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORM DEMO</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <form>
+    <div class="container">
+     <h1 style="text-align: center;">Job Application Form</h1><hr>
+     <p>Thank you for your interest in working with us.Please check below for available job opportunities that meet your criteria and send your application by fillng out the Job Application Form.</p>
+     <label for="Name">Name:</label>
+     <input type="text" placeholder="First">
+     <input type="text" placeholder="Last"><br>
+     <label for="Email">Email:</label>
+     <input type="email" placeholder="example@gmail.com" style="width: 90%;"><br>
+     <label for="select">what position are you applying for?</label><br>
+     <select name="select">
+        <option value="Manager">Manager</option>
+        <option value="Cashier">Cashier</option>
+        <option value="Developer">Developer</option>
+     </select>
+     <label for="date">Avalable date</label>
+     <input type="date" placeholder="MM/DD/YYYY"><br>
+     <div class="radio">
+        <label for="text">What is your current employee status?</label><br>
+         <input type="radio" name="status" value="Employed">
+        <label for="Employed">Employed</label>
+        <input type="radio" name="status" value="Self-employed">
+        <label for="Self-employed" style="margin-right: 100px;">Self-employed</label><br>
+        <input type="radio" name="status" value="Unemloyed">
+        <label for="Unemployed">Unemployed</label>
+        <input type="radio" name="status" value="Student">
+        <label for="Student">Student</label>
+        </div>
+     <br>
+     <label for="url">Please provide your resume link</label><br>
+     <input type="url" name="url" placeholder="https//www.example.com">
+     <label for="resume">Please upload your resume</label><br>
+     <label for="text">Do you have references?(optional)</label><br>
+     <input type="text" placeholder="First">
+     <input type="text" placeholder="Last"><br>
+     <label for="text">Reference email</label><br>
+     <input type="email" placeholder="reference@gmailcom" style="width: 90%;""><br>
+     <button type="submit" class="sub">Submit</button>
+     <button type="apply">Apply</button>
+ </div>
+</form>
+
+</body>
+</html>

@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"/>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+        }
+        nav{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 20px;
+        }
+        ul{
+            display: flex;
+            justify-content: space-between;
+
+        }
+        ul li{
+           padding: 0px 30px;
+           list-style: none;
+        }
+        a{
+            text-decoration: none;
+            color: black;
+            
+        }
+        button{
+            margin-right: 20px;
+            padding: 5px 20px;
+            border-radius: 5px;
+        }
+        .log{
+            background-color: white;
+            color: black;
+            border: none;
+        }
+        .log:hover{
+            background-color: green;
+            color: white;
+        }
+        .register{
+            background-color: green;
+            color: white;
+            border: none;
+        }
+        .register:hover{
+             background-color: white;
+            color: black;
+        }
+        .text{
+            margin: 100px;
+        }
+        h1{
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            padding-bottom: 10px;
+        }
+        pre{
+            padding: 5px 0;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        }
+        .down-btn{
+            margin: 100px;
+            background-color: white;
+            width: 35%;
+            border: solid #ddd;
+            border-radius: 2px;
+            padding-top: 5px;
+            padding-bottom: 5px;
+            }
+            .job{
+                border-top: none;
+                border-bottom: none;
+                border-left: none;
+                border-radius: 0;
+                background-color: white;
+            }
+            .job:hover{
+                background-color:green ;
+                color: white;
+            }
+            .city{
+                border-top: none;
+                border-bottom: none;
+                border-left: none;
+                border-right: none;
+                background-color: white;
+            }
+            .city:hover{
+                 background-color:green ;
+                color: white;
+            }
+            .search{
+                background-color: green;
+                color: white;
+                padding: 10px 28px;
+                border: none;
+            }
+            .search:hover{
+                background-color: white;
+                color: black;
+            }
+            img{
+                width: 40%;
+                position: absolute;
+                top: 100px;
+                left: 800px;
+                height: 80%;
+            }
+         
+    
+         @media screen and (max-width: 1024px){
+            nav{
+                width: 120%;
+            }
+            .log{
+            background-color: white;
+            color: black;
+            border: none;
+        }
+        .log:hover{
+            background-color: skyblue;
+            color: white;
+        }
+        .register{
+            background-color: skyblue;
+            color: white;
+            border: none;
+        }
+        .register:hover{
+             background-color: white;
+            color: black;
+        }
+        .text{
+            margin: 100px;
+        }
+        h1{
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            padding-bottom: 5px;
+        }
+        pre{
+            padding: 5px 0;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        }
+        .down-btn{
+            margin: 100px;
+            background-color: white;
+            width: 70%;
+            border: solid #ddd;
+            border-radius: 2px;
+            padding-top: 5px;
+            padding-bottom: 5px;
+            }
+            .job{
+                border-top: none;
+                border-bottom: none;
+                border-left: none;
+                border-radius: 0;
+                background-color: white;
+            }
+            .job:hover{
+                background-color:skyblue;
+                color: white;
+            }
+            .city{
+                border-top: none;
+                border-bottom: none;
+                border-left: none;
+                border-right: none;
+                background-color: white;
+            }
+            .city:hover{
+                 background-color:skyblue;
+                color: white;
+            }
+            .search{
+                background-color: skyblue;
+                color: white;
+                padding: 10px 20px;
+                border: none;
+            }
+            .search:hover{
+                background-color: white;
+                color: black;
+            }
+            img{
+                width: 40%;
+                position: absolute;
+                top: 100px;
+                left: 800px;
+                height: 80%;
+            
+            
+            }
+        }
+               @media screen and (max-width: 600px){
+            nav{
+                width: 180%;
+            }
+            .log{
+            background-color: white;
+            color: black;
+            border: none;
+        }
+        .log:hover{
+            background-color: skyblue;
+            color: white;
+        }
+        .register{
+            background-color: green;
+            color: white;
+            border: none;
+        }
+        .register:hover{
+             background-color: white;
+            color: skyblue;
+        }
+        .text{
+            margin: 100px;
+        }
+        h1{
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            padding-bottom: 5px;
+        }
+        pre{
+            padding: 5px 0;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        }
+        .down-btn{
+            margin: 100px;
+            background-color: white;
+            width: 95%;
+            border: solid #ddd;
+            border-radius: 2px;
+            padding-top: 5px;
+            padding-bottom: 5px;
+            }
+            .job{
+                border-top: none;
+                border-bottom: none;
+                border-left: none;
+                border-radius: 0;
+                background-color: white;
+            }
+            .job:hover{
+                background-color:skyblue;
+                color: white;
+            }
+            .city{
+                border-top: none;
+                border-bottom: none;
+                border-left: none;
+                border-right: none;
+                background-color: white;
+            }
+            .city:hover{
+                 background-color:skyblue;
+                color: white;
+            }
+            .search{
+                background-color: skyblue;
+                color: white;
+                padding: 10px 20px;
+                border: none;
+            }
+            .search:hover{
+                background-color: white;
+                color: black;
+            }
+            img{
+                width: 80%;
+                position: absolute;
+                top: 100px;
+                left: 800px;
+                height: 80%;
+            
+            
+            }
+        }
+       
+            
+           
+                </style>
+</head>
+<body>
+    <div class="container">
+        <nav>
+            <h2 class="logo"><b>S.U CLIINIC</b></h2>
+            <div class="head">
+                <ul>
+                    <a href="#"><li>Home</li></a>
+                    <a href="#"><li>Course</li></a>
+                    <a href="#"><li>Career advice</li></a>
+                    <a href="#"><li>Company A-Z</li></a>
+                </ul>
+                </div>
+                <div class="top-btn">
+                <button class="log">Login</button>
+                <button class="register">Register</button>
+                </div>
+             </nav>
+             <main class="hero">
+                <div class="hero-content">
+                    <div class="text">
+                        <h1>Find your Dream <br>job with us</h1>
+                        <pre>Find job on us, the job search app built to help you every step of</pre>
+                        <pre>the way. Get free access to millions of job postings personalise</pre>
+                        <pre>your search and submit ob applications</pre>
+                        </div>
+                        <div class="down-btn">
+                            <button class="job"><i class="fa fa-search" aria-hidden="true"></i> Job or keyword</button>
+                            <button class="city"><i class="fa fa-map-marker" aria-hidden="true"></i> City or zip code</button>
+                            <button class="search">Search</button>
+                        </div>
+                        <div class="imgs">
+                             <img src="image/find-job-concept-photo-removebg-preview.png" alt="good job">
+                        </div>
+                        
+                </div>
+             </main>
+    </div>
+</body>
+</html>

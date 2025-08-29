@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table,th,td{
+            border: 1px solid black;
+            text-align: center;
+        
+        }
+        table{
+            width: 100%;
+
+        }
+        .yellow{
+          background-color: rgb(195, 243, 107);
+        }
+        .green{
+            background-color: rgb(91, 250, 138);
+        }
+        .blue{
+            background-color: rgb(148, 148, 245);
+        }
+        th,td{
+            border-style: dashed;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <tr>
+        <th rowspan="3">Day</th>
+        <th colspan="2">Seminar</th>
+        <th rowspan="3">Topics</th>
+        </tr>
+        <tr>
+            <th colspan="2">Schedule</th>
+        </tr>
+        <tr>
+            <th>Begin</th>
+            <th>End</th>
+        </tr>
+        <tr>
+            <td rowspan="2">Monday</td>
+            <td rowspan="2" class="yellow">8:00am</td>
+            <td rowspan="2" class="blue">5:00pm</td>
+            <td>Introduction to XMl</td>
+        </tr>
+        <tr>
+            <td>Validity:DTD and Relax NG</td>
+        </tr>
+        <tr>
+            <td rowspan="3">Tuesday</td>
+            <td class="yellow">8:00am</td>
+            <td class="yellow">11:am</td>
+            <td rowspan="2">XPath</td>
+        </tr>
+        <tr>
+            <td class="yellow">11:00am</td>
+            <td class="green">2:00pm</td>
+        </tr>
+        <tr>
+            
+            <td class="green">2:00pm</td>
+            <td class="blue">5:00pm</td>
+            <td>XSL Transformations</td>
+        </tr>
+        <tr>
+            <td>Wednesday</td>
+            <td class="yellow">8:00am</td>
+            <td class="green">12:00pm</td>
+            <td>XSL Formatting Objects</td>
+        </tr>
+    </table>
+</body>
+</html>
